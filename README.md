@@ -39,3 +39,4 @@ Personnalisation
 - Ajustez la hauteur du carrousel via --carousel-h et la largeur via --container dans :root.
 # bright-studiov2
 # bright-studiov2
+# bright-studiov2
