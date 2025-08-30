@@ -38,3 +38,4 @@ Personnalisation
 - Mettez votre police (.woff2 ou URL d’intégration) si vous souhaitez coller à la référence.
 - Ajustez la hauteur du carrousel via --carousel-h et la largeur via --container dans :root.
 # bright-studiov2
+# bright-studiov2
