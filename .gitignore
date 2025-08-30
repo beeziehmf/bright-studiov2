@@ -1,0 +1,13 @@
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# archives temporaires
+*.zip
+*.tar.gz
+
+# builds (si ajoutés plus tard)
+dist/
+build/

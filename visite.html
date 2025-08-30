@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BRIGHTS STUDIO — Visite immersive</title>
+  <meta name="description" content="Visite immersive des œuvres sur fond noir — univers Brights Studio." />
+  <style>
+    :root{
+      --ink:#f5f5f5;--muted:#b7b7b7;--accent:#C58553;--line:rgba(255,255,255,.12);
+      --space:clamp(14px,2.4vw,28px);--container:min(1200px,94vw);--radius:16px;
+    }
+    html,body{height:100%;background:#0b0b0b;color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5}
+    a{color:inherit;text-decoration:none}
+    .container{width:var(--container);margin:0 auto}
+    header{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{font-family:"Didot",serif}
+    .back{border:1px solid var(--line);padding:8px 12px;border-radius:999px;color:var(--muted)}
+    .hero{min-height:86vh;display:grid;place-items:center;position:relative;overflow:hidden}
+    .hero .bg{position:absolute;inset:0;background:radial-gradient(50% 50% at 50% 40%,rgba(197,133,83,.18),transparent 60%)}
+    .hero .copy{position:relative;text-align:center;max-width:900px;padding:calc(var(--space)*2) var(--space)}
+    .hero h1{font-family:"Didot",serif;font-size:clamp(32px,6vw,64px);letter-spacing:.4px;text-shadow:0 2px 20px rgba(0,0,0,.6)}
+    .hero p{color:var(--muted)}
+    section{padding:calc(var(--space)*3) 0}
+    .panel{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(18px,4vw,48px);align-items:center}
+    .panel:nth-child(even){grid-template-columns:1fr 1.2fr}
+    .frame{background:#0e0e0e;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+    .frame img{width:100%;height:auto;display:block;object-fit:cover}
+    .text h2{font-family:"Didot",serif;font-size:clamp(22px,3.2vw,40px)}
+    .text p{color:var(--muted)}
+    .chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);margin-right:6px}
+    .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease, transform .7s ease}
+    .reveal.visible{opacity:1;transform:none}
+    footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted)}
+    @media(max-width:980px){.panel{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">BRIGHTS STUDIO — Visite</div>
+      <a class="back" href="brightslights.html">Retour</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="bg"></div>
+    <div class="copy">
+      <h1>Plongez dans l’univers — fond noir, pure émotion</h1>
+      <p>Une sélection d’œuvres et de scènes d’atelier, alternant textes et images pour une immersion totale.</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="panel reveal">
+      <div class="frame p-lax" data-speed="0.15"><img src="image/grandplanpoisson.jpeg" alt="Grand Poisson"></div>
+      <div class="text">
+        <span class="chip">Œuvre</span><span class="chip">Symboles</span>
+        <h2>Fluidité et symbole</h2>
+        <p>Le mouvement de l’eau et la grâce du poisson dialoguent avec notre imaginaire. Une composition organique, profonde, presque méditative.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="panel reveal">
+      <div class="text">
+        <span class="chip">Portrait</span><span class="chip">Empreinte</span>
+        <h2>Présence humaine</h2>
+        <p>Visage, regard, traces du vécu. La lumière sculpte les traits et laisse percevoir un récit intime.</p>
+      </div>
+      <div class="frame p-lax" data-speed="0.12"><img src="image/crownman.jpeg" alt="Portrait couronné"></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="panel reveal">
+      <div class="frame p-lax" data-speed="0.18"><img src="image/artiste-femme.jpeg" alt="Artiste et modèle"></div>
+      <div class="text">
+        <span class="chip">Atelier</span><span class="chip">Processus</span>
+        <h2>Dans l’atelier</h2>
+        <p>Entre gestes et matières, l’artiste façonne son univers. Les préparatifs deviennent des scènes, chaque détail a sa place.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="panel reveal">
+      <div class="text">
+        <span class="chip">Série</span><span class="chip">Koi</span>
+        <h2>Regards croisés</h2>
+        <p>Une proximité assumée avec le sujet. Les textures affleurent, le cadre se rapproche — l’émotion aussi.</p>
+      </div>
+      <div class="frame p-lax" data-speed="0.2"><img src="image/poissonsgrossis.jpeg" alt="Koi & Visage"></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="panel reveal">
+      <div class="frame p-lax" data-speed="0.1"><img src="image/brightsimage.jpeg" alt="Présence"></div>
+      <div class="text">
+        <span class="chip">Présence</span><span class="chip">Silence</span>
+        <h2>Temps suspendu</h2>
+        <p>Un instant où l’air semble ralenti. Le regard trouve un appui, puis s’évade vers une autre histoire.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="panel reveal">
+      <div class="text">
+        <span class="chip">Série</span><span class="chip">Triptyque</span>
+        <h2>Variations et échos</h2>
+        <p>Une séquence d’images qui se répondent, comme une respiration. Les couleurs et les formes créent un rythme.</p>
+      </div>
+      <div class="frame"><img src="image/les3tableau.jpeg" alt="Les trois tableaux"></div>
+    </div>
+  </section>
+
+  <footer class="container">
+    © BRIGHTS STUDIO — Visite immersive
+  </footer>
+
+  <script>
+  (function(){
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!prefersReduced && 'IntersectionObserver' in window){
+      const io = new IntersectionObserver((entries)=>{
+        for(const e of entries){ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target);} }
+      }, {threshold:.15});
+      document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
+    }
+
+    // Parallax subtle effect on frames
+    const frames = Array.from(document.querySelectorAll('.p-lax'));
+    const onScroll = () => {
+      if(prefersReduced) return;
+      const y = window.scrollY || 0;
+      frames.forEach(f=>{
+        const speed = parseFloat(f.getAttribute('data-speed')||'0.15');
+        const rect = f.getBoundingClientRect();
+        const offset = (rect.top + rect.height/2 - window.innerHeight/2) * speed * -0.08;
+        f.style.transform = `translateY(${offset.toFixed(2)}px)`;
+      });
+    };
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  })();
+  </script>
+</body>
+</html>
